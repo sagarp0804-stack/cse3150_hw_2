@@ -14,14 +14,14 @@ namespace GreetingUtils{
 		
 		int msg_size = msg.length();
 
-		char* char_array = new char[msg_size + 1];
+		char* char_array = new char[msg_size+1];
 		
 		for(int i = 0;i < msg_size;i++){
 			char_array[i] = msg.at(i);
 
 		}
 		
-		char_array[msg_size + 1] = '\0';		
+		char_array[msg_size] = '\0';		
 
 
 		return char_array;
